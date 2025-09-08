@@ -1,0 +1,225 @@
+@import url('./tokens.css');
+
+/* Figtree font faces from assets/fonts */
+@font-face {
+    font-family: 'Figtree';
+    src: url('../assets/fonts/Figtree-VariableFont_wght.ttf') format('truetype');
+    font-weight: 500 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('../assets/fonts/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 500 800;
+    font-style: italic;
+}
+
+/* Reset margins & paddings */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Reset body text line height */
+body {
+    line-height: 1.5;
+}
+
+
+body {
+    background-color: var(--color-yellow);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-body);
+    color: var(--color-gray-950);
+    margin: 0;
+    min-width: 320px;
+    max-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+}
+
+h1 {
+    font-weight: var(--font-weight-extrabold);
+    margin: 0;
+}
+
+
+/* Mobile-first styles: base styles are for mobile */
+
+main {
+    width: 100%;
+    max-width: var(--layout-mobile-width);
+    margin: 0 auto;
+    background-color: white;
+    display: flex;
+    padding: var(--spacing-500, 24px);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--spacing-500, 24px);
+    border-radius: 20px;
+    border: 1px solid var(--color-gray-950, #111);
+    background: var(--color-white, #FFF);
+    box-shadow: 8px 8px 0 0 #000;
+}
+
+.top-section img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.top-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-250, 12px);
+}
+
+.mid-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-150, 12px);
+    align-self: stretch;
+}
+
+.badge {
+    max-width: fit-content;
+    padding: 4px 12px;
+    color: var(--color-gray-950);
+    background-color: var(--color-yellow);
+    border-radius: 4px;
+    font-weight: var(--font-size-body);
+    color: var(--color-gray-950, #111);
+    font-family: Figtree;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 150%;
+    /* 18px */
+}
+
+.title {
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--color-gray-950, #111);
+    align-self: stretch;
+    /* text-preset-1 */
+    font-family: Figtree;
+    font-size: var(--font-size-body, 24px);
+    font-style: normal;
+    font-weight: 800;
+    line-height: 150%;
+    /* 36px */
+}
+
+.description {
+    color: var(--color-gray-500, #6B6B6B);
+
+    /* text-preset-2 */
+    font-family: Figtree;
+    font-size: var(--font-size-text-preset-2, 16px);
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    /* 24px */
+}
+
+.date {
+    color: var(--color-gray-950, #111);
+    font-family: Figtree;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    /* 18px */
+}
+
+.bottom-section {
+    display: flex;
+    align-items: flex-start;
+    align-items: center;
+    gap: var(--spacing-250, 12px);
+}
+
+.author {
+    color: var(--color-gray-950, #111);
+
+    /* text-preset-3-bold */
+    font-family: Figtree;
+    font-size: var(--font-size-text-preset-3, 14px);
+    font-style: normal;
+    font-weight: 800;
+    line-height: 150%;
+    /* 21px */
+}
+
+/* Responsive: Desktop styles override mobile styles */
+@media (min-width: 768px) {
+
+    * {
+        margin: 0
+    }
+
+    main {
+        max-width: 384px;
+    }
+
+    .top-section img {
+        display: flex;
+        align-items: center;
+        align-self: stretch;
+        border-radius: 10px;
+        background: var(--color-yellow, #F4D04E);
+    }
+
+    .date {
+        color: var(--color-gray-950, #111);
+        /* text-preset-3 */
+        font-family: Figtree;
+        font-size: var(--font-size-text-preset-3, 14px);
+        font-style: normal;
+        font-weight: 500;
+        line-height: 150%;
+        /* 21px */
+    }
+
+    .title {
+        color: var(--color-gray-950, #111);
+
+        /* text-preset-1 */
+        font-family: Figtree;
+        font-size: var(--spacing-200, 24px);
+        font-style: normal;
+        font-weight: 800;
+        line-height: 150%;
+        /* 36px */
+    }
+
+    .author {
+        color: var(--color-gray-950, #111);
+        /* text-preset-3-bold */
+        font-family: Figtree;
+        font-size: var(--font-size-text-preset-3, 14px);
+        font-style: normal;
+        font-weight: 800;
+        line-height: 150%;
+        /* 21px */
+    }
+
+    .badge {
+        color: var(--color-gray-950, #111);
+
+        /* text-preset-3-bold */
+        font-family: Figtree;
+        font-size: var(--font-size-text-preset-3, 14px);
+        font-style: normal;
+        font-weight: 800;
+        line-height: 150%;
+        /* 21px */
+    }
+
+}
